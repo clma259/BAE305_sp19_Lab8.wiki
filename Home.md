@@ -6,10 +6,10 @@
 The purpose of this lab is to learn how to use transistors as switches and current control devices. This is done by building five different circuits, a normal switch-LED, a transistor switch-LED, a current control transistor-LED, a transistor switch-motor, and a current control transistor-motor. For the first circuit, we switched an LED on and off directly connected to a switch and measured the different voltages. For the second circuit, we switched an LED on and off directly connected to a transistor and measures the different voltages. For the third circuit, we switched an LED on and off through a transistor and measured the different voltages at different LED brightness levels. For the fourth circuit, we turned a motor on and off through a transistor and measured the different voltages. For the fifth circuit, we controlled a motor's current and speed through a transistor and measured the different voltages for the different fan speeds. Finally, we wrote Arduino code that controlled the fan speed to turn off, ramp up, stay on at full speed, and then ramp down. 
 
 # Materials  
-* Resistors  
-* * 270 Ohm
-* * 1 kOhm
-* * 2.2 kOhm
+* Resistors:  
+ * 270 Ohm
+ * 1 kOhm
+ * 2.2 kOhm
 * Breadboard  
 * 1k Potentiometer  
 * Wires
@@ -48,5 +48,7 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 What are your results?
 
 # Discussion
+How does the current through the button compare between circuits 1 and 2?  
+
 How does the gain and saturation voltage vary between the circuit configurations?  
 
