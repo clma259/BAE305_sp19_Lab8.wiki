@@ -48,7 +48,7 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 
 
 # Test Results
-What are your results?
+https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.14.54%20PM.png
 
 # Discussion
 How does the current through the button compare between circuits 1 and 2?  
