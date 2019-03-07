@@ -7,9 +7,9 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 
 # Materials  
 * Resistors:  
- * 270 Ohm
- * 1 kOhm
- * 2.2 kOhm
+  * 270 Ohm
+  * 1 kOhm
+  * 2.2 kOhm
 * Breadboard  
 * 1k Potentiometer  
 * Wires
