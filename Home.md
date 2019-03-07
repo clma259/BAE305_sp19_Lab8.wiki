@@ -16,6 +16,7 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 * Green LED  
 * JE125 Diode
 * Pinned Button  
+* Transistor 
 * DC 0.17A NMB-MAT Minebea Motor, Model FBA08A12M
 
 # Assembly Procedures
