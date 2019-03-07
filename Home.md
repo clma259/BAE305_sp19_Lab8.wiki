@@ -30,10 +30,20 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 * SparkFun RedBoard - Programmed with Arduino & computer cord
 
 # Test Procedures
-How did you test the system to get your results
+## Circuit 1  
+
+## Circuit 2  
+
+## Circuit 3  
+
+## Circuit 4  
+
+## Circuit 5  
+
 
 # Test Results
 What are your results?
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+How does the gain and saturation voltage vary between the circuit configurations?  
+
