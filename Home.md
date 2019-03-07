@@ -54,3 +54,4 @@ How does the current through the button compare between circuits 1 and 2?
 
 How does the gain and saturation voltage vary between the circuit configurations?  
 
+lol circuit off    
