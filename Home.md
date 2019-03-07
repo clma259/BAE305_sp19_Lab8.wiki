@@ -3,23 +3,31 @@
 # By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The purpose of this lab is to learn how to use transistors as switches and current control devices. This is done by building five different circuits, a normal switch-LED, a transistor switch-LED, a current control transistor-LED, a transistor switch-motor, and a current control transistor-motor. For the first circuit, we switched an LED on and off directly connected to a switch and measured the different voltages. For the second circuit, we switched an LED on and off directly connected to a transistor and measures the different voltages. For the third circuit, we switched an LED on and off through a transistor and measured the different voltages at different LED brightness levels. For the fourth circuit, we turned a motor on and off through a transistor and measured the different voltages. For the fifth circuit, we controlled a motor's current and speed through a transistor and measured the different voltages for the different fan speeds. Finally, we wrote Arduino code that controlled the fan speed to turn off, ramp up, stay on at full speed, and then ramp down. 
 
-# Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+# Materials  
+* Resistors  
+* Breadboard  
+* 1k Potentiometer  
+* Wires
+* Green LED  
+* Pinned Button  
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+## Circuit 1  
+
+## Circuit 2  
+
+## Circuit 3  
+
+## Circuit 4  
+
+## Circuit 5  
 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+* Fluke 87V True RMS Multimeter
+* Global Specialties Model 1301A Power Supply (Station 1)
+* SparkFun RedBoard - Programmed with Arduino & computer cord
 
 # Test Procedures
 How did you test the system to get your results
@@ -29,4 +37,3 @@ What are your results?
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
