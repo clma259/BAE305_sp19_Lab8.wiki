@@ -52,8 +52,7 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.14.54%20PM.png" align="left" height="400"  ></a>
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.17.12%20PM.png" align="center" height="200"  ></a>  
 ## Circuit 2  
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.14.54%20PM.png" align="left" height="400"  ></a>
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.17.12%20PM.png" align="center" height="200"  ></a>  
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.19.18%20PM.png" align="left" height="400"  ></a>  
 ## Circuit 3  
 
 ## Circuit 4  
