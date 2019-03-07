@@ -1,4 +1,4 @@
-# Lab 8
+# Lab 8 - Transistors and Transistor Switches
 
 # By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
