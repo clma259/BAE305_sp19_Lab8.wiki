@@ -14,6 +14,7 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 * 1k Potentiometer  
 * Wires
 * Green LED  
+* Diode
 * Pinned Button  
 
 # Assembly Procedures
