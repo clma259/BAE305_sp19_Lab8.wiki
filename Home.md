@@ -84,6 +84,15 @@ Attach the power supply to the breadboard and set it to 5V.
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%205.png" align="center" height="400"  ></a>
 
+## Circuit 5 Part 2- Current Control Transistor-LED
+8.Write this code to control the fan speed:
+- Off 10 seconds
+- Ramp up 30 seconds
+- Full speed 10 seconds
+- Ramp down 30 seconds
+- Repeat
+9. Replace the potentiometer with the Arduino connecting the PWM pin to point T6.  
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.56.28%20PM.png" align="center" height="400"  ></a>
 
 
@@ -104,6 +113,12 @@ Finally,  Calculate the current through the the listed components by using Ohm's
 
 
 ## Circuits 3 & 5 
+Circuit 3 requires taking measurements across the various nodal points with the LED on full brightness, super dim, and four points in between. Adjust the potentiometer to get the in-between points. 
+
+Circuit 5 requires taking measurements across the various nodal points with the fan on full speed, super slow, and four points in between. Adjust the potentiometer to get the in-between points. Follow the below procedure to take the measurements (same as with circuits 1, 2, & 4).
+
+Using the schematics above, measure the voltage at each nodal point (T1, T2, etc.) and record in the 'Test Point' part of the table. Once each point has been measured, use the nodes to calculate the voltage drop across the listed 'Components' in the middle of the table. 
+Finally,  Calculate the current through the the listed components by using Ohm's law.
 
 
 
