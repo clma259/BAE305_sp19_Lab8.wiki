@@ -22,13 +22,33 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 # Assembly Procedures
 ## Circuit 1  
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%201.png" align="center" height="350"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/IMG_5868.JPG" align="center" height="400"  ></a>
+
 ## Circuit 2  
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%202.png" align="center" height="400"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/IMG_5869.JPG" align="center" height="400"  ></a>
 
 ## Circuit 3  
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%203.png" align="center" height="400"  ></a>
+
+
 ## Circuit 4  
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%204.png" align="center" height="400"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/IMG_5871.JPG" align="center" height="400"  ></a>
+
 ## Circuit 5  
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%205.png" align="center" height="400"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.56.28%20PM.png" align="center" height="400"  ></a>
+
 
 # Test Equipment
 * Fluke 87V True RMS Multimeter
@@ -47,6 +67,9 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 ## Circuit 5  
 
 
+
+
+
 # Test Results
 ## Circuit 1  
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.14.54%20PM.png" align="center" height="400"  ></a>
@@ -62,6 +85,7 @@ The purpose of this lab is to learn how to use transistors as switches and curre
   
 ## Circuit 5  
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/results%205.PNG" align="center" height="500"  ></a> 
 
 
 # Discussion
