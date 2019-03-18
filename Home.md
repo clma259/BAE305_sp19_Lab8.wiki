@@ -85,7 +85,7 @@ Attach the power supply to the breadboard and set it to 5V.
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%205.png" align="center" height="400"  ></a>
 
 ## Circuit 5 Part 2- Current Control Transistor-LED
-8.Write this code to control the fan speed:
+8. Write this code to control the fan speed:
 - Off 10 seconds
 - Ramp up 30 seconds
 - Full speed 10 seconds
