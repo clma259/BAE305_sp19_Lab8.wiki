@@ -37,9 +37,9 @@ Attach the power supply to the breadboard and set it to 5V.
 ## Circuit 2 - Transistor Switch-LED
 1. Wire from the power rail, to the 270 ohm resistor.
 2. In series, place the green LED.
-3. In series, place pin 2 of the diode to the LED.
-4. Wire pin 3 of the diode to ground. 
-5. Wire pin 1 of the diode to the 1k ohm resistor. 
+3. In series, place pin 2 of the transistor to the LED.
+4. Wire pin 3 of the transistor to ground. 
+5. Wire pin 1 of the transistor to the 1k ohm resistor. 
 6. In series, place the button switch connected to the 1k ohm resistor. 
 7. Connect the other pin of the button switch to the power rail. 
 
@@ -50,9 +50,9 @@ Attach the power supply to the breadboard and set it to 5V.
 ## Circuit 3 - Current Control Transistor-LED
 1. Wire from the power rail, to the 270 ohm resistor.
 2. In series, place the green LED.
-3. In series, place pin 2 of the diode to the LED.
-4. Wire pin 3 of the diode to ground. 
-5. Wire pin 1 of the diode to the 1k ohm resistor. 
+3. In series, place pin 2 of the transistor to the LED.
+4. Wire pin 3 of the transistor to ground. 
+5. Wire pin 1 of the transistor to the 1k ohm resistor. 
 6. In series, place the 1k ohm potentiometer connected to the middle pin of the 1k ohm resistor. 
 7. Connect the third pin of the potentiometer to ground and the first pin to the power rail. 
 
@@ -60,13 +60,27 @@ Attach the power supply to the breadboard and set it to 5V.
 
 
 ## Circuit 4 - Transistor Switch-Motor
+1. Wire from the power rail, to the 2.2 ohm resistor.
+2. Place the fan and the diode in parallel connected to the 2.2 ohm resistor with the diode not allowing current through (See schematic below).
+3. Connect the fan and diode circuit to pin 2 of the transistor.
+4. Wire pin 3 of the transistor to ground. 
+5. Wire pin 1 of the transistor to the 1k ohm resistor. 
+6. In series, place the button switch connected to the 1k ohm resistor. 
+7. Connect the other pin of the button switch to the power rail. 
   
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%204.png" align="center" height="400"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/IMG_5871.JPG" align="center" height="400"  ></a>
 
-## Circuit 5  
+## Circuit 5 - Current Control Transistor-LED
+1. Wire from the power rail, to the 2.2 ohm resistor.
+2. Place the fan and the diode in parallel connected to the 2.2 ohm resistor with the diode not allowing current through (See schematic below).
+3. Connect the fan and diode circuit to pin 2 of the transistor.
+4. Wire pin 3 of the transistor to ground. 
+5. Wire pin 1 of the transistor to the 1k ohm resistor. 
+6. In series, place the 1k ohm potentiometer connected to the middle pin of the 1k ohm resistor. 
+7. Connect the third pin of the potentiometer to ground and the first pin to the power rail. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%205.png" align="center" height="400"  ></a>
 
