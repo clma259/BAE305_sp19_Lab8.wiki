@@ -18,9 +18,16 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 * Pinned Button  
 * Transistor 
 * DC 0.17A NMB-MAT Minebea Motor, Model FBA08A12M
+* Power Supply 
 
 # Assembly Procedures
+1. Attach the power supply to the breadboard and set it to 5V.
+ 
 ## Circuit 1  
+1. Wire from the power rail, to the 270 resistor.
+2. In series, place the green LED.
+3. In series, place the button switch.
+4. Wire the other end of the button switch to the ground rail.
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%201.png" align="center" height="350"  ></a>
 
@@ -56,15 +63,19 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 * SparkFun RedBoard - Programmed with Arduino & computer cord
 
 # Test Procedures
-## Circuit 1  
+**Measure and record all actual resistor values and the voltage output of the power supply to use in calculations.**
 
-## Circuit 2  
+## Circuit 1, 2, & 4 
+Using the schematics above, measure the voltage at each nodal point (T1, T2, etc.) and record in the 'Test Point' part of the table. Once each point has been measured, use the nodes to calculate the voltage drop across the listed 'Components' in the middle of the table. _Example Circuit 1: Component R1 Voltage Across (Circuit on) =  T1 - T2 = 4.962V - 4.961V = 0.001V._ 
 
-## Circuit 3  
+Finally,  Calculate the current through the the listed components by using Ohm's law. _Example Circuit 1: Current through (Circuit on) D1 = R1 voltage / R1 resistance = 0.001V/267.8ohms = 3.73e-6A._ 
 
-## Circuit 4  
+**Reminder: Current in series is constant.**
 
-## Circuit 5  
+
+## Circuits 3 & 5 
+
+
 
 
 
