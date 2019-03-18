@@ -21,9 +21,10 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 * Power Supply 
 
 # Assembly Procedures
-1. Attach the power supply to the breadboard and set it to 5V.
+
+Attach the power supply to the breadboard and set it to 5V.
  
-## Circuit 1  
+## Circuit 1 - Normal Switch-LED  
 1. Wire from the power rail, to the 270 resistor.
 2. In series, place the green LED.
 3. In series, place the button switch.
@@ -33,13 +34,21 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/IMG_5868.JPG" align="center" height="400"  ></a>
 
-## Circuit 2  
+## Circuit 2 - Transistor Switch-LED
+1. Wire from the power rail, to the 270 ohm resistor.
+2. In series, place the green LED.
+3. In series, place pin 2 of the diode to the LED.
+4. Wire pin 3 of the diode to ground. 
+5. Wire pin 1 of the diode to the 1k ohm resistor. 
+6. In series, place the button switch connected to the 1k resistor. 
+7. Connect the other pin of the button switch to the power rail. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%202.png" align="center" height="400"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/IMG_5869.JPG" align="center" height="400"  ></a>
 
-## Circuit 3  
+## Circuit 3 - Current Control Transistor-LED
+
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%203.png" align="center" height="400"  ></a>
 
@@ -70,7 +79,7 @@ Using the schematics above, measure the voltage at each nodal point (T1, T2, etc
 
 Finally,  Calculate the current through the the listed components by using Ohm's law. _Example Circuit 1: Current through (Circuit on) D1 = R1 voltage / R1 resistance = 0.001V/267.8ohms = 3.73e-6A._ 
 
-**Reminder: Current in series is constant.**
+**Reminder: Current in series is constant. Voltage is measured by placing the multimeter in parallel with the circuit element.**
 
 
 ## Circuits 3 & 5 
