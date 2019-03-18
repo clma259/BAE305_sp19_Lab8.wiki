@@ -16,7 +16,7 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 * Green LED  
 * JE125 Diode
 * Pinned Button  
-* Transistor 
+* TIP 31C Transistor 
 * DC 0.17A NMB-MAT Minebea Motor, Model FBA08A12M
 * Power Supply 
 
@@ -25,7 +25,7 @@ The purpose of this lab is to learn how to use transistors as switches and curre
 Attach the power supply to the breadboard and set it to 5V.
  
 ## Circuit 1 - Normal Switch-LED  
-1. Wire from the power rail, to the 270 resistor.
+1. Wire from the power rail to the 270 resistor.
 2. In series, place the green LED.
 3. In series, place the button switch.
 4. Wire the other end of the button switch to the ground rail.
@@ -40,7 +40,7 @@ Attach the power supply to the breadboard and set it to 5V.
 3. In series, place pin 2 of the diode to the LED.
 4. Wire pin 3 of the diode to ground. 
 5. Wire pin 1 of the diode to the 1k ohm resistor. 
-6. In series, place the button switch connected to the 1k resistor. 
+6. In series, place the button switch connected to the 1k ohm resistor. 
 7. Connect the other pin of the button switch to the power rail. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%202.png" align="center" height="400"  ></a>
@@ -48,12 +48,19 @@ Attach the power supply to the breadboard and set it to 5V.
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/IMG_5869.JPG" align="center" height="400"  ></a>
 
 ## Circuit 3 - Current Control Transistor-LED
-
+1. Wire from the power rail, to the 270 ohm resistor.
+2. In series, place the green LED.
+3. In series, place pin 2 of the diode to the LED.
+4. Wire pin 3 of the diode to ground. 
+5. Wire pin 1 of the diode to the 1k ohm resistor. 
+6. In series, place the 1k ohm potentiometer connected to the middle pin of the 1k ohm resistor. 
+7. Connect the third pin of the potentiometer to ground and the first pin to the power rail. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%203.png" align="center" height="400"  ></a>
 
 
-## Circuit 4  
+## Circuit 4 - Transistor Switch-Motor
+  
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Circuit%204.png" align="center" height="400"  ></a>
 
@@ -109,8 +116,21 @@ Finally,  Calculate the current through the the listed components by using Ohm's
 
 
 # Discussion
-How does the current through the button compare between circuits 1 and 2?  
+
+
+Circuit 2: 
+How does the current through the button compare between circuits 1 and 2?
+
+What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? In this state, the transistor should be operating in the saturation region. The datasheet mentions a maximum voltage drop (VCE) of 1.2V. We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?
+
+Circuit 4:
+What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
+
+How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+
+
+Overall:
 
 How does the gain and saturation voltage vary between the circuit configurations?  
 
-lol circuit off    
+LOL CIRCUIT OFF  
