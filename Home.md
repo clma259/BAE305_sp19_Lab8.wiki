@@ -133,9 +133,12 @@ Finally,  Calculate the current through the the listed components by using Ohm's
   
 ## Circuit 2  
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.19.18%20PM.png" align="center" height="500"  ></a>  
+
 ## Circuit 3  
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.21.32%20PM.png" align="center" height="500"  ></a>    
   
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/c3.PNG" align="center" height="350"  ></a> 
+
 ## Circuit 4  
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/Screen%20Shot%202019-03-07%20at%204.25.48%20PM.png" align="center" height="500"  ></a> 
   
@@ -143,6 +146,7 @@ Finally,  Calculate the current through the the listed components by using Ohm's
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/results%205.PNG" align="center" height="500"  ></a> 
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab8/blob/master/c5.PNG" align="center" height="350"  ></a> 
 
 # Discussion
 
