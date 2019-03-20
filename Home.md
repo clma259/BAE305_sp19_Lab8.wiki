@@ -151,19 +151,30 @@ Finally,  Calculate the current through the the listed components by using Ohm's
 # Discussion
 
 
-Circuit 2: 
-How does the current through the button compare between circuits 1 and 2?
+## Circuit 2: 
+How does the current through the button compare between circuits 1 and 2?  
 
-What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? In this state, the transistor should be operating in the saturation region. The datasheet mentions a maximum voltage drop (VCE) of 1.2V. We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?
+* The current through the button in circuit 1 was measured was determined by the aforementioned equation outlined under the Test Procedures as 3.73E-06 Amperes, and the current through the button in current 2 was calculated as 1.01E-03 Amperes. 
 
-Circuit 4:
-What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
+What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? In this state, the transistor should be operating in the saturation region. The datasheet mentions a maximum voltage drop (VCE) of 1.2V. We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?  
+  
+* The voltage drop across the transistor when the LED is on is 4.345 Volts. As the maximum listed voltage drop in the datasheet is supposed to be 1.2V, we can see that our measured voltage is not ideal. 
 
-How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+## Circuit 4:
+What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?  
 
+* The voltage drop across the transistor when the motor is on is 4.141V. In circuit 2 we saw a voltage drop of 4.345V which indicates that the motor has more resistance than the LED light that affects the transistor. 
 
-Overall:
+How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?  
+  
+* The current through the motor was calculated to be 5.65E0-02 Amperes. The LED circuit had a current of 1.01E-03 Amperes which shows that it could not support the motor directly and would need the transistor switch in the circuit to allow more power to the motor. 
+
+## Overall:
 
 How does the gain and saturation voltage vary between the circuit configurations?  
 
-LOL CIRCUIT OFF  
+* In all of the circuits in this lab, we found our saturation voltage to be quite high, and our gain due to the resistors in the circuit to be low with the exception of Circuit 4 which had a substantially higher gain. 
+
+### Disclaimer: 
+
+Due to unclear language in the lab report, our group performed all of our tests without turning on the DC Power Supply when measuring certain data that needed the "Circuit On" to obtain correct data. When we brought this discrepancy to the attention of the professor, we were instructed to complete the lab using the current method for consistency purposes. 
