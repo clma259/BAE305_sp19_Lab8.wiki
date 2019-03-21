@@ -179,4 +179,4 @@ How does the gain and saturation voltage vary between the circuit configurations
 
 ### Disclaimer: 
 
-Due to unclear language in the lab report, our group performed all of our tests without turning on the DC Power Supply when measuring certain data that needed the "Circuit Off" to obtain correct data. When we brought this discrepancy to the attention of the professor, we were instructed to complete the lab using the current method for consistency purposes. 
+Due to unclear language in the lab instructions, our group performed all of our tests without "turning on" the circuit by activating the transistor; we simply turned the DC Power Supply on and off to obtain the needed data. When we brought this discrepancy to the attention of the professor, we were instructed to complete the lab using the current method for consistency purposes. 
