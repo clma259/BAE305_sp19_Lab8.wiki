@@ -5,6 +5,8 @@
 # Summary
 The purpose of this lab is to learn how to use transistors as switches and current control devices. This is done by building five different circuits, a normal switch-LED, a transistor switch-LED, a current control transistor-LED, a transistor switch-motor, and a current control transistor-motor. For the first circuit, we switched an LED on and off directly connected to a switch and measured the different voltages. For the second circuit, we switched an LED on and off directly connected to a transistor and measures the different voltages. For the third circuit, we switched an LED on and off through a transistor and measured the different voltages at different LED brightness levels. For the fourth circuit, we turned a motor on and off through a transistor and measured the different voltages. For the fifth circuit, we controlled a motor's current and speed through a transistor and measured the different voltages for the different fan speeds. Finally, we wrote Arduino code that controlled the fan speed to turn off, ramp up, stay on at full speed, and then ramp down. 
 
+Due to unclear language in the original lab report, our group performed all of the below tests with the power supply off where we were required to check voltages for "Circuit off". Because of this discrepancy, our results are likely slightly off from the desired results. Consequently, we found the transistors to have a larger voltage drop across them than the datasheet's 1.2V listed value. We also found a very low gain value for circuit 5 while circuit 3 had gain values more closely associated with actual values. 
+
 # Materials  
 * Resistors:  
   * 270 Ohm
@@ -154,16 +156,16 @@ Finally,  Calculate the current through the the listed components by using Ohm's
 ## Circuit 2: 
 How does the current through the button compare between circuits 1 and 2?  
 
-* The current through the button in circuit 1 was measured was determined by the aforementioned equation outlined under the Test Procedures as 3.73E-06 Amperes, and the current through the button in current 2 was calculated as 1.01E-03 Amperes. 
+* The current through the button in circuit 1 measured was determined by the aforementioned equation outlined under the Test Procedures as 3.73E-06 Amperes, and the current through the button in current 2 was calculated as 1.01E-03 Amperes. 
 
 What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? In this state, the transistor should be operating in the saturation region. The datasheet mentions a maximum voltage drop (VCE) of 1.2V. We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?  
   
-* The voltage drop across the transistor when the LED is on is 4.345 Volts. As the maximum listed voltage drop in the datasheet is supposed to be 1.2V, we can see that our measured voltage is not ideal. 
+* The voltage drop across the transistor when the LED is on is 3.44 Volts. As the maximum listed voltage drop in the datasheet is supposed to be 1.2V, we can see that our measured voltage is not ideal and is much higher than the listed value. 
 
 ## Circuit 4:
 What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?  
 
-* The voltage drop across the transistor when the motor is on is 4.141V. In circuit 2 we saw a voltage drop of 4.345V which indicates that the motor has more resistance than the LED light that affects the transistor. 
+* The voltage drop across the transistor when the motor is on is 4.141V. In circuit 2 we saw a voltage drop of 3.44V which indicates that the motor has more resistance than the LED light that affects the transistor. 
 
 How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?  
   
@@ -173,8 +175,8 @@ How much current is going through the motor? How does this compare to the curren
 
 How does the gain and saturation voltage vary between the circuit configurations?  
 
-* In all of the circuits in this lab, we found our saturation voltage to be quite high, and our gain due to the resistors in the circuit to be low with the exception of Circuit 4 which had a substantially higher gain. 
+* In all of the circuits in this lab, we found our saturation voltage to be quite high, and our gain to be low in circuit 5 and high in circuit 3. 
 
 ### Disclaimer: 
 
-Due to unclear language in the lab report, our group performed all of our tests without turning on the DC Power Supply when measuring certain data that needed the "Circuit On" to obtain correct data. When we brought this discrepancy to the attention of the professor, we were instructed to complete the lab using the current method for consistency purposes. 
+Due to unclear language in the lab report, our group performed all of our tests without turning on the DC Power Supply when measuring certain data that needed the "Circuit Off" to obtain correct data. When we brought this discrepancy to the attention of the professor, we were instructed to complete the lab using the current method for consistency purposes. 
